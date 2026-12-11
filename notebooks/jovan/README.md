@@ -6,7 +6,7 @@ Team: D'Angelo Manzo, Adam Moine, me. TA: Shengkun Cui.
 Typed up on Dec 10, 2026 from my project folders, serial logs and saved event dumps.
 The date on each entry is the day the work happened (from the file and log
 timestamps). Days with no files or logs don't have an entry. Nothing of mine is dated between
-Oct 14 and Nov 4, or between Nov 4 and Nov 30, so those weeks are empty.
+Oct 14 and Nov 4, or between Nov 4 and Nov 29, so those weeks are empty.
 
 Figures are Fig 1 to Fig 10. Equations are (1) to (10).
 
@@ -339,6 +339,26 @@ Fig 6. Filter + detection response (progress report figure).
 
 ---
 
+## Nov 29, 2026
+
+Goal: find a BMI270 fast. We need one.
+
+- Looked for somewhere near Chicago to buy one the same day.
+- What I found:
+  - SparkFun 6DoF IMU Breakout, BMI270 (Qwiic), part SEN-22397, about $15
+  - smaller version of the same board, SEN-22398, about $18
+  - Arduino Nano 33 BLE Sense Rev2 has a BMI270 on it. Whole board, not a breakout,
+    but fine for testing the sensor.
+  - Micro Center in Chicago sometimes has SparkFun boards. Couldn't confirm stock, need
+    to call first.
+  - online (SparkFun or DigiKey) is 1 to 3 days
+  - SparkFun's older BMI270 board (SPX-17353) is retired, don't order that one
+- Didn't write down why we needed it or whether we bought one. Two days later (Dec 1)
+  the BMI270 on the PCB was giving "no reading" on almost every line, and by Dec 3 it
+  was reporting.
+
+---
+
 ## Nov 30, 2026
 
 Goal: my slides for the mock presentation.
@@ -605,3 +625,4 @@ Goal: get the semester's record into one notebook for checkout.
 8. Esri World Street Map tile service. (map background, Dec 3)
 9. IEEE Code of Ethics. (ethics section, Oct 2 and final report)
 10. ECE 445 course website: final report guidelines, lab notebook requirements.
+11. SparkFun, 6DoF IMU Breakout BMI270 (Qwiic), SEN-22397 product page. (Nov 29)
