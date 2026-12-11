@@ -5,8 +5,10 @@ Team: D'Angelo Manzo, Adam Moine, me. TA: Shengkun Cui.
 
 Typed up on Dec 10, 2026 from my project folders, serial logs and saved event dumps.
 The date on each entry is the day the work happened (from the file and log
-timestamps). Days with no files or logs don't have an entry. Nothing of mine is dated between
-Oct 14 and Nov 4, or between Nov 4 and Nov 29, so those weeks are empty.
+timestamps). Days with no files or logs don't have an entry. In some weeks I was helping
+Adam and D'Angelo with their parts and left no files of my own. Those weeks are short
+entries marked "from memory". What they were working on is taken from the schedule
+table in our final report. I have nothing for Oct 19 to 25.
 
 Figures are Fig 1 to Fig 10. Equations are (1) to (10).
 
@@ -391,6 +393,21 @@ longer one. Script outline:
    lockout, blue/yellow/red rules
 4. run it
 
+Same week, from memory: Adam finished the schematic and started the PCB layout and
+routing (Oct 12 to 18 in our schedule). I helped him with that. Details are in his
+notebook.
+
+---
+
+## Week of Oct 26 to Nov 1, 2026 (from memory)
+
+Goal: help D'Angelo get ready for PCB assembly.
+
+- D'Angelo started the firmware this week and got things ready for assembling the PCB.
+  I helped him with that.
+- No files or logs of mine from this week. Typed up Dec 10 from memory. Details are in
+  D'Angelo's notebook.
+
 ---
 
 ## Nov 4, 2026
@@ -537,6 +554,43 @@ the PCB yet. That's down to getting a programmer, and it has cost about a week.
 
 ![Fig 6](fig06_dsp_response.png)
 Fig 6. Filter + detection response (progress report figure).
+
+Rest of this week (Nov 2 to 8), from memory: Adam was doing the PCB review, component
+and footprint checks and final layout prep. D'Angelo was assembling and soldering the
+PCB, troubleshooting the hardware, and working on USB communication and the LSM303. I
+helped both of them. My own part that week is the schematic check and firmware above.
+
+---
+
+## Week of Nov 9 to 15, 2026 (from memory)
+
+Goal: help D'Angelo with programming and firmware testing.
+
+- D'Angelo was programming and debugging with the ESP32 and testing firmware. I helped
+  him with that.
+- No files or logs of mine from this week. Typed up Dec 10 from memory.
+
+---
+
+## Week of Nov 16 to 22, 2026 (from memory)
+
+Goal: help D'Angelo with GPS and the sensors on the PCB.
+
+- D'Angelo was working on GNSS communication, live sensor measurements, and
+  troubleshooting the BMI270. I helped him with that.
+- No files or logs of mine from this week. Typed up Dec 10 from memory.
+
+---
+
+## Week of Nov 23 to 28, 2026 (from memory)
+
+Goal: help D'Angelo with the detection firmware.
+
+- D'Angelo was working on hazard detection, flash storage, proximity monitoring, BMI270
+  integration and threshold calibration. I helped him with that.
+- The BMI270 was still being troubleshot these weeks. See my Nov 29 entry about finding
+  another one.
+- No files or logs of mine from this week. Typed up Dec 10 from memory.
 
 ---
 
